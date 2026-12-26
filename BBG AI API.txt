@@ -1,0 +1,3488 @@
+ Command agg in package agg
+ Command aha in package aha
+ Command adb in package android-tools
+ Command ant in package ant
+ Command ab in package apache2
+ Command apt in package apt
+ Command arj in package arj
+ Command ark in package ark from the x11-repo repository
+ Command a2x in package asciidoc
+ Command asy in package asymptote
+ Command at in package at
+ Command als in package atool
+ Command aws in package awscli
+ Command bat in package bat
+ Command bc in package bc
+ Command bsh in package beanshell
+ Command bed in package bed
+ Command as in package binutils
+ Command bk in package bk
+ Command atc in package bsd-games
+ Command buf in package buf
+ Command ash in package busybox
+ Command bvi in package bvi
+ Command cfm in package cfm
+ Command cjs in package cjs from the x11-repo repository
+ Command c++ in package clang
+ Command ccr in package codecrypt
+ Command cbc in package coinor-cbc
+ Command clp in package coinor-clp
+ Command ctr in package containerd from the root-repo repository
+ Command [ in package coreutils
+ Command ocs in package cscope
+ Command lp in package cups
+ Command cvs in package cvs
+ Command d8 in package d8
+ Command dar in package dar
+ Command sh in package dash
+ Command dlv in package delve
+ Command dia in package dia from the x11-repo repository
+ Command cmp in package diffutils
+ Command bzz in package djvulibre
+ Command dig in package dnsutils
+ Command scp in package dropbear
+ Command dtc in package dtc
+ Command dte in package dte
+ Command dua in package dua
+ Command duc in package duc
+ Command duf in package duf
+ Command duk in package duktape
+ Command dwm in package dwm from the x11-repo repository
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ecj in package ecj
+ Command ecl in package ecl
+ Command ed in package ed
+ Command eja in package eja
+ Command ef in package electric-fence
+ Command iex in package elixir
+ Command eog in package eog from the x11-repo repository
+ Command eom in package eom from the x11-repo repository
+ Command erl in package erlang
+ Command et in package et
+ Command tsh in package etsh
+ Command eww in package eww from the x11-repo repository
+ Command eza in package eza
+ Command fcp in package fcp
+ Command fd in package fd
+ Command fdm in package fdm
+ Command feh in package feh from the x11-repo repository
+ Command fff in package fff
+ Command fio in package fio from the root-repo repository
+ Command bbc in package flang
+ Command fm in package fm
+ Command fx in package fx
+ Command fzf in package fzf
+ Command fzy in package fzy
+ Command gac in package gap
+ Command dl in package gatling
+ Command awk in package gawk
+ Command gbt in package gbt
+ Command gdb in package gdb
+ Command gdu in package gdu
+ Command era in package geth-utils
+ Command gh in package gh
+ Command ghc in package ghc
+ Command gs in package ghostscript
+ Command git in package git
+ Command ein in package gitoxide
+ Command gio in package glib
+ Command gn in package gn
+ Command gpg in package gnupg
+ Command go in package golang
+ Command tsc in package gotify
+ Command gm in package graphicsmagick
+ Command dot in package graphviz
+ Command eqn in package groff
+ Command gsf in package gsf-tools
+ Command gum in package gum
+ Command gw in package gw from the x11-repo repository
+ Command ghb in package handbrake from the x11-repo repository
+ Command hx in package helix
+ Command hcd in package hfsutils
+ Command hh in package hstr
+ Command hub in package hub
+ Command hut in package hut
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command iat in package iat
+ Command ftp in package inetutils
+ Command ip in package iproute2
+ Command na6 in package ipv6toolkit
+ Command vvp in package iverilog
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command joe in package joe
+ Command jq in package jq
+ Command jql in package jql
+ Command joe in package jupp
+ Command jwm in package jwm from the x11-repo repository
+ Command k9s in package k9s
+ Command kak in package kakoune
+ Command kew in package kew
+ Command kig in package kig from the x11-repo repository
+ Command k in package kona
+ Command ksu in package krb5
+ Command dub in package ldc
+ Command ldd in package ldd
+ Command lf in package lf
+ Command lha in package lhasa
+ Command pl in package libgnustep-base
+ Command dwp in package libllvm
+ Command psl in package libpsl
+ Command h3 in package libuber-h3
+ Command cvt in package libxcvt from the x11-repo repository
+ Command lit in package lit
+ Command ld in package lld
+ Command ar in package llvm
+ Command not in package llvm-tools
+ Command lnd in package lnd
+ Command ksh in package loksh
+ Command lr in package lr
+ Command lrb in package lrzsz
+ Command lsd in package lsd
+ Command lua in package lua51
+ Command lua in package lua52
+ Command lua in package lua53
+ Command lua in package lua54
+ Command lua in package lua55
+ Command lux in package lux
+ Command lx in package lux-cli
+ Command lvm in package lvm2 from the root-repo repository
+ Command lyx in package lyx from the x11-repo repository
+ Command lz4 in package lz4
+ Command m4 in package m4
+ Command ali in package mailutils
+ Command man in package mandoc
+ Command mvn in package maven
+ Command mc in package mc
+ Command mdp in package mdp
+ Command mdb in package mercury
+ Command ray in package mesa-demos from the x11-repo repository
+ Command mg in package mg
+ Command mlr in package miller
+ Command al in package mono
+ Command mop in package mop
+ Command pee in package moreutils
+ Command mpc in package mpc
+ Command mpd in package mpd
+ Command mpv in package mpv
+ Command mpv in package mpv-x from the x11-repo repository
+ Command lz in package mtools
+ Command mtr in package mtr from the root-repo repository
+ Command mu in package mu
+ Command mr in package myrepos
+ Command psc in package n-t-roff-sc
+ Command tic in package ncurses-utils
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command arp in package net-tools
+ Command nc in package netcat-openbsd
+ Command nim in package nim
+ Command nc in package nmap
+ Command ali in package nmh
+ Command nnn in package nnn
+ Command nms in package no-more-secrets
+ Command npm in package npm
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command oma in package oma
+ Command iv in package openimageio from the x11-repo repository
+ Command jar in package openjdk-21
+ Command jar in package openjdk-25
+ Command scp in package openssh
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command sem in package parallel
+ Command gp in package pari
+ Command fpp in package pathpicker
+ Command pb in package pb
+ Command pet in package pet
+ Command php in package php
+ Command pil in package picolisp
+ Command ode in package plotutils from the x11-repo repository
+ Command ps in package procps
+ Command cct in package proj
+ Command pd in package proot-distro
+ Command pup in package pup
+ Command pv in package pv
+ Command pip in package python-pip
+ Command q in package q-dns-client
+ Command moc in package qt5-qtbase from the x11-repo repository
+ Command qml in package qt5-qtdeclarative from the x11-repo repository
+ Command qev in package qt5-qttools from the x11-repo repository
+ Command qjs in package quickjs-ng
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rbw in package rbw
+ Command rc in package rc
+ Command ci in package rcs
+ Command rem in package remind
+ Command icp in package renameutils
+ Command rig in package rig
+ Command rip in package rip2
+ Command rg in package ripgrep
+ Command rga in package ripgrep-all
+ Command rnr in package rnr
+ Command rpm in package rpm
+ Command rq in package rq
+ Command erb in package ruby
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command net in package samba
+ Command scc in package scc
+ Command sd in package sd
+ Command srm in package secure-delete
+ Command sed in package sed
+ Command shc in package shc
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command fls in package sleuthkit
+ Command gst in package smalltalk
+ Command rec in package sox
+ Command st in package st from the x11-repo repository
+ Command svn in package subversion
+ Command sun in package sun
+ Command sr in package surfraw
+ Command tar in package tar
+ Command tsp in package task-spooler
+ Command tcc in package tcc
+ Command nns in package tcllib
+ Command tdl in package tdl
+ Command tea in package tea
+ Command tsh in package teleport-tsh
+ Command am in package termux-am
+ Command cmd in package termux-tools
+ Command ebb in package texlive-bin
+ Command tig in package tig
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command tor in package tor
+ Command trz in package trzsz-go
+ Command tsu in package tsu
+ Command tut in package tut
+ Command tjs in package txikijs
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command upx in package upx
+ Command cal in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command viu in package viu
+ Command vlc in package vlc
+ Command vlc in package vlc-qt from the x11-repo repository
+ Command vtm in package vtm
+ Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command wiz in package wiz
+ Command wol in package wol
+ Command wrk in package wrk
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh
+ Command xml in package xmlstarlet
+ Command X in package xorg-server from the x11-repo repository
+ Command twm in package xorg-twm from the x11-repo repository
+ Command xev in package xorg-xev from the x11-repo repository
+ Command xxd in package xxd
+ Command xz in package xz-utils
+ Command yad in package yad from the x11-repo repository
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zip in package zip
+ Command zk in package zk
+ Command znc in package znc
+ Command zsh in package zsh
+~/downloads $
+~/downloads $ केवल अधिकृत Admin के लिए:
+केवल: command not found
+~/downloads $
+~/downloads $ - API Management।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - AI Model Management।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - API Connection Testing।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Provider Management।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Database Monitoring।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - User Management।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Server Status।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Generation History।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Upload History।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Error Logs।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - System Settings।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $
+~/downloads $ API Keys को सुरक्षित रखें और कभी सार्वजनिक न करें।
+No command API found, did you mean:
+ Command 7zz in package 7zip
+ Command ack in package ack-grep
+ Command acr in package acr
+ Command age in package age
+ Command agg in package agg
+ Command aha in package aha
+ Command adb in package android-tools
+ Command ant in package ant
+ Command ab in package apache2
+ Command apt in package apt
+ Command arj in package arj
+ Command ark in package ark from the x11-repo repository
+ Command a2x in package asciidoc
+ Command asy in package asymptote
+ Command at in package at
+ Command als in package atool
+ Command aws in package awscli
+ Command bat in package bat
+ Command bc in package bc
+ Command bsh in package beanshell
+ Command bed in package bed
+ Command as in package binutils
+ Command bk in package bk
+ Command atc in package bsd-games
+ Command buf in package buf
+ Command ash in package busybox
+ Command bvi in package bvi
+ Command cfm in package cfm
+ Command cjs in package cjs from the x11-repo repository
+ Command c++ in package clang
+ Command ccr in package codecrypt
+ Command cbc in package coinor-cbc
+ Command clp in package coinor-clp
+ Command ctr in package containerd from the root-repo repository
+ Command [ in package coreutils
+ Command ocs in package cscope
+ Command lp in package cups
+ Command cvs in package cvs
+ Command d8 in package d8
+ Command dar in package dar
+ Command sh in package dash
+ Command dlv in package delve
+ Command dia in package dia from the x11-repo repository
+ Command cmp in package diffutils
+ Command bzz in package djvulibre
+ Command dig in package dnsutils
+ Command scp in package dropbear
+ Command dtc in package dtc
+ Command dte in package dte
+ Command dua in package dua
+ Command duc in package duc
+ Command duf in package duf
+ Command duk in package duktape
+ Command dwm in package dwm from the x11-repo repository
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ecj in package ecj
+ Command ecl in package ecl
+ Command ed in package ed
+ Command eja in package eja
+ Command ef in package electric-fence
+ Command iex in package elixir
+ Command eog in package eog from the x11-repo repository
+ Command eom in package eom from the x11-repo repository
+ Command erl in package erlang
+ Command et in package et
+ Command tsh in package etsh
+ Command eww in package eww from the x11-repo repository
+ Command eza in package eza
+ Command fcp in package fcp
+ Command fd in package fd
+ Command fdm in package fdm
+ Command feh in package feh from the x11-repo repository
+ Command fff in package fff
+ Command fio in package fio from the root-repo repository
+ Command bbc in package flang
+ Command fm in package fm
+ Command fx in package fx
+ Command fzf in package fzf
+ Command fzy in package fzy
+ Command gac in package gap
+ Command dl in package gatling
+ Command awk in package gawk
+ Command gbt in package gbt
+ Command gdb in package gdb
+ Command gdu in package gdu
+ Command era in package geth-utils
+ Command gh in package gh
+ Command ghc in package ghc
+ Command gs in package ghostscript
+ Command git in package git
+ Command ein in package gitoxide
+ Command gio in package glib
+ Command gn in package gn
+ Command gpg in package gnupg
+ Command go in package golang
+ Command tsc in package gotify
+ Command gm in package graphicsmagick
+ Command dot in package graphviz
+ Command eqn in package groff
+ Command gsf in package gsf-tools
+ Command gum in package gum
+ Command gw in package gw from the x11-repo repository
+ Command ghb in package handbrake from the x11-repo repository
+ Command hx in package helix
+ Command hcd in package hfsutils
+ Command hh in package hstr
+ Command hub in package hub
+ Command hut in package hut
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command iat in package iat
+ Command ftp in package inetutils
+ Command ip in package iproute2
+ Command na6 in package ipv6toolkit
+ Command vvp in package iverilog
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command joe in package joe
+ Command jq in package jq
+ Command jql in package jql
+ Command joe in package jupp
+ Command jwm in package jwm from the x11-repo repository
+ Command k9s in package k9s
+ Command kak in package kakoune
+ Command kew in package kew
+ Command kig in package kig from the x11-repo repository
+ Command k in package kona
+ Command ksu in package krb5
+ Command dub in package ldc
+ Command ldd in package ldd
+ Command lf in package lf
+ Command lha in package lhasa
+ Command pl in package libgnustep-base
+ Command dwp in package libllvm
+ Command psl in package libpsl
+ Command h3 in package libuber-h3
+ Command cvt in package libxcvt from the x11-repo repository
+ Command lit in package lit
+ Command ld in package lld
+ Command ar in package llvm
+ Command not in package llvm-tools
+ Command lnd in package lnd
+ Command ksh in package loksh
+ Command lr in package lr
+ Command lrb in package lrzsz
+ Command lsd in package lsd
+ Command lua in package lua51
+ Command lua in package lua52
+ Command lua in package lua53
+ Command lua in package lua54
+ Command lua in package lua55
+ Command lux in package lux
+ Command lx in package lux-cli
+ Command lvm in package lvm2 from the root-repo repository
+ Command lyx in package lyx from the x11-repo repository
+ Command lz4 in package lz4
+ Command m4 in package m4
+ Command ali in package mailutils
+ Command man in package mandoc
+ Command mvn in package maven
+ Command mc in package mc
+ Command mdp in package mdp
+ Command mdb in package mercury
+ Command ray in package mesa-demos from the x11-repo repository
+ Command mg in package mg
+ Command mlr in package miller
+ Command al in package mono
+ Command mop in package mop
+ Command pee in package moreutils
+ Command mpc in package mpc
+ Command mpd in package mpd
+ Command mpv in package mpv
+ Command mpv in package mpv-x from the x11-repo repository
+ Command lz in package mtools
+ Command mtr in package mtr from the root-repo repository
+ Command mu in package mu
+ Command mr in package myrepos
+ Command psc in package n-t-roff-sc
+ Command tic in package ncurses-utils
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command arp in package net-tools
+ Command nc in package netcat-openbsd
+ Command nim in package nim
+ Command nc in package nmap
+ Command ali in package nmh
+ Command nnn in package nnn
+ Command nms in package no-more-secrets
+ Command npm in package npm
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command oma in package oma
+ Command iv in package openimageio from the x11-repo repository
+ Command jar in package openjdk-21
+ Command jar in package openjdk-25
+ Command scp in package openssh
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command sem in package parallel
+ Command gp in package pari
+ Command fpp in package pathpicker
+ Command pb in package pb
+ Command pet in package pet
+ Command php in package php
+ Command pil in package picolisp
+ Command ode in package plotutils from the x11-repo repository
+ Command ps in package procps
+ Command cct in package proj
+ Command pd in package proot-distro
+ Command pup in package pup
+ Command pv in package pv
+ Command pip in package python-pip
+ Command q in package q-dns-client
+ Command moc in package qt5-qtbase from the x11-repo repository
+ Command qml in package qt5-qtdeclarative from the x11-repo repository
+ Command qev in package qt5-qttools from the x11-repo repository
+ Command qjs in package quickjs-ng
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rbw in package rbw
+ Command rc in package rc
+ Command ci in package rcs
+ Command rem in package remind
+ Command icp in package renameutils
+ Command rig in package rig
+ Command rip in package rip2
+ Command rg in package ripgrep
+ Command rga in package ripgrep-all
+ Command rnr in package rnr
+ Command rpm in package rpm
+ Command rq in package rq
+ Command erb in package ruby
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command net in package samba
+ Command scc in package scc
+ Command sd in package sd
+ Command srm in package secure-delete
+ Command sed in package sed
+ Command shc in package shc
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command fls in package sleuthkit
+ Command gst in package smalltalk
+ Command rec in package sox
+ Command st in package st from the x11-repo repository
+ Command svn in package subversion
+ Command sun in package sun
+ Command sr in package surfraw
+ Command tar in package tar
+ Command tsp in package task-spooler
+ Command tcc in package tcc
+ Command nns in package tcllib
+ Command tdl in package tdl
+ Command tea in package tea
+ Command tsh in package teleport-tsh
+ Command am in package termux-am
+ Command cmd in package termux-tools
+ Command ebb in package texlive-bin
+ Command tig in package tig
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command tor in package tor
+ Command trz in package trzsz-go
+ Command tsu in package tsu
+ Command tut in package tut
+ Command tjs in package txikijs
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command upx in package upx
+ Command cal in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command viu in package viu
+ Command vlc in package vlc
+ Command vlc in package vlc-qt from the x11-repo repository
+ Command vtm in package vtm
+ Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command wiz in package wiz
+ Command wol in package wol
+ Command wrk in package wrk
+ Command wvPS in package wv-tools
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh
+ Command xml in package xmlstarlet
+ Command X in package xorg-server from the x11-repo repository
+ Command twm in package xorg-twm from the x11-repo repository
+ Command xev in package xorg-xev from the x11-repo repository
+ Command xxd in package xxd
+ Command xz in package xz-utils
+ Command yad in package yad from the x11-repo repository
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zip in package zip
+ Command zk in package zk
+ Command znc in package znc
+ Command zsh in package zsh
+~/downloads $
+~/downloads $ 11. SERVER SYSTEM
+No command 11. found, did you mean:
+ Command e16 in package e16 from the x11-repo repository
+~/downloads $
+~/downloads $ Production-ready Server Architecture तैयार करें।
+Production-ready: command not found
+~/downloads $
+~/downloads $ - Node.js Backend।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Express API।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Secure Database।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Environment Variables।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Background Job Queue।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Redis Support।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Video Processing Worker।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Secure File Storage।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Cloud Deployment।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - HTTPS।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Authentication।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Backup और Recovery।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Health Check Endpoint।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $
+~/downloads $ Android मोबाइल से Admin Dashboard और Server Monitoring की सुविधा दें।
+Android: command not found
+~/downloads $
+~/downloads $ 12. FRONTEND DESIGN
+No command 12. found, did you mean:
+ Command a2x in package asciidoc
+ Command r2 in package radare2
+ Command x2x in package x2x from the x11-repo repository
+~/downloads $
+~/downloads $ Premium Dark Navy + Purple + White Design।
+No command Premium found, did you mean:
+ Command osmium in package osmium-tool
+ Command remind in package remind
+~/downloads $
+~/downloads $ मुख्य मेनू:
+मुख्य: command not found
+~/downloads $
+~/downloads $ 1. Home Dashboard
+No command 1. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 2. AI Chat
+No command 2. found, did you mean:
+ Command ab in package apache2
+ Command a2x in package asciidoc
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 3. AI Image
+No command 3. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 4. AI Video
+No command 4. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command c44 in package djvulibre
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 5. AI Website Builder
+No command 5. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 6. AI Voice
+No command 6. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 7. AI Translator
+No command 7. found, did you mean:
+ Command 7z in package p7zip
+~/downloads $ 8. AI Coding
+No command 8. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 9. My Projects
+No command 9. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository  Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k9s in package k9s
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4                               Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol                               Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb                               Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep                          Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin                      Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty                               Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository                                                    Command vt in package virustotal-cli
+ Command vi in package vis                              Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils                         Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 10. Social Media
+No command 10. found, did you mean:                     Command 2048 in package 2048-c
+ Command 7zz in package 7zip
+ Command ack in package ack-grep                        Command acr in package acr
+ Command age in package age
+ Command agg in package agg
+ Command aha in package aha
+ Command adb in package android-tools
+ Command ant in package ant
+ Command ab in package apache2
+ Command apt in package apt
+ Command arj in package arj
+ Command ark in package ark from the x11-repo repository
+ Command a2x in package asciidoc
+ Command asy in package asymptote
+ Command at in package at
+ Command als in package atool
+ Command aws in package awscli
+ Command bat in package bat
+ Command bc in package bc
+ Command bsh in package beanshell
+ Command bed in package bed
+ Command as in package binutils
+ Command bk in package bk
+ Command atc in package bsd-games
+ Command buf in package buf
+ Command ash in package busybox
+ Command bvi in package bvi
+ Command cfm in package cfm
+ Command cjs in package cjs from the x11-repo repository
+ Command c++ in package clang                           Command ccr in package codecrypt
+ Command cbc in package coinor-cbc
+ Command clp in package coinor-clp
+ Command ctr in package containerd from the root-repo repository
+ Command [ in package coreutils
+ Command ocs in package cscope
+ Command lp in package cups
+ Command cvs in package cvs
+ Command d8 in package d8
+ Command dar in package dar
+ Command sh in package dash
+ Command dlv in package delve
+ Command dia in package dia from the x11-repo repository
+ Command cmp in package diffutils
+ Command bzz in package djvulibre
+ Command dig in package dnsutils
+ Command scp in package dropbear
+ Command dtc in package dtc                             Command dte in package dte
+ Command dua in package dua
+ Command duc in package duc
+ Command duf in package duf
+ Command duk in package duktape                         Command dwm in package dwm from the x11-repo repository
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ecj in package ecj
+ Command ecl in package ecl
+ Command ed in package ed
+ Command eja in package eja
+ Command ef in package electric-fence
+ Command iex in package elixir
+ Command eog in package eog from the x11-repo repository
+ Command eom in package eom from the x11-repo repository
+ Command erl in package erlang
+ Command et in package et
+ Command tsh in package etsh
+ Command eww in package eww from the x11-repo repository
+ Command eza in package eza
+ Command fcp in package fcp
+ Command fd in package fd
+ Command fdm in package fdm
+ Command feh in package feh from the x11-repo repository
+ Command fff in package fff
+ Command fio in package fio from the root-repo repository
+ Command bbc in package flang                           Command fm in package fm
+ Command fx in package fx                               Command fzf in package fzf
+ Command fzy in package fzy
+ Command gac in package gap
+ Command dl in package gatling
+ Command awk in package gawk
+ Command gbt in package gbt
+ Command gdb in package gdb
+ Command gdu in package gdu
+ Command era in package geth-utils
+ Command gh in package gh                               Command ghc in package ghc
+ Command gs in package ghostscript
+ Command git in package git
+ Command ein in package gitoxide
+ Command gio in package glib
+ Command gn in package gn
+ Command gpg in package gnupg
+ Command go in package golang
+ Command tsc in package gotify
+ Command gm in package graphicsmagick                   Command dot in package graphviz
+ Command eqn in package groff
+ Command gsf in package gsf-tools                       Command gum in package gum
+ Command gw in package gw from the x11-repo repository
+ Command ghb in package handbrake from the x11-repo repository
+ Command hx in package helix
+ Command hcd in package hfsutils
+ Command hh in package hstr
+ Command hub in package hub
+ Command hut in package hut
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command iat in package iat
+ Command ftp in package inetutils
+ Command ip in package iproute2
+ Command na6 in package ipv6toolkit
+ Command vvp in package iverilog
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo                               Command joe in package joe
+ Command jq in package jq
+ Command jql in package jql
+ Command joe in package jupp                            Command jwm in package jwm from the x11-repo repository
+ Command k9s in package k9s
+ Command kak in package kakoune
+ Command kew in package kew
+ Command kig in package kig from the x11-repo repository
+ Command k in package kona
+ Command ksu in package krb5
+ Command dub in package ldc
+ Command ldd in package ldd
+ Command lf in package lf
+ Command lha in package lhasa
+ Command pl in package libgnustep-base                  Command dwp in package libllvm
+ Command psl in package libpsl
+ Command h3 in package libuber-h3
+ Command cvt in package libxcvt from the x11-repo repository
+ Command lit in package lit
+ Command ld in package lld
+ Command ar in package llvm
+ Command not in package llvm-tools                      Command lnd in package lnd
+ Command ksh in package loksh                           Command lr in package lr
+ Command lrb in package lrzsz                           Command lsd in package lsd
+ Command lua in package lua51
+ Command lua in package lua52                           Command lua in package lua53
+ Command lua in package lua54
+ Command lua in package lua55
+ Command lux in package lux
+ Command lx in package lux-cli
+ Command lvm in package lvm2 from the root-repo repository
+ Command lyx in package lyx from the x11-repo repository
+ Command lz4 in package lz4
+ Command m4 in package m4
+ Command ali in package mailutils
+ Command man in package mandoc
+ Command mvn in package maven
+ Command mc in package mc
+ Command mdp in package mdp
+ Command mdb in package mercury
+ Command ray in package mesa-demos from the x11-repo repository
+ Command mg in package mg
+ Command mlr in package miller
+ Command al in package mono
+ Command mop in package mop
+ Command pee in package moreutils
+ Command mpc in package mpc
+ Command mpd in package mpd
+ Command mpv in package mpv
+ Command mpv in package mpv-x from the x11-repo repository
+ Command lz in package mtools
+ Command mtr in package mtr from the root-repo repository
+ Command mu in package mu
+ Command mr in package myrepos
+ Command psc in package n-t-roff-sc
+ Command tic in package ncurses-utils
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command arp in package net-tools
+ Command nc in package netcat-openbsd
+ Command nim in package nim
+ Command nc in package nmap
+ Command ali in package nmh
+ Command nnn in package nnn
+ Command nms in package no-more-secrets
+ Command npm in package npm
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command oma in package oma
+ Command iv in package openimageio from the x11-repo repository
+ Command jar in package openjdk-21
+ Command jar in package openjdk-25
+ Command scp in package openssh
+ Command o in package orbiton
+ Command 7z in package p7zip                            Command sem in package parallel
+ Command gp in package pari
+ Command fpp in package pathpicker
+ Command pb in package pb
+ Command pet in package pet
+ Command php in package php                             Command pil in package picolisp
+ Command ode in package plotutils from the x11-repo repository
+ Command ps in package procps
+ Command cct in package proj
+ Command pd in package proot-distro
+ Command pup in package pup
+ Command pv in package pv                               Command pip in package python-pip
+ Command q in package q-dns-client
+ Command moc in package qt5-qtbase from the x11-repo repository                                                Command qml in package qt5-qtdeclarative from the x11-repo repository                                         Command qev in package qt5-qttools from the x11-repo repository                                               Command qjs in package quickjs-ng
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2                          Command rbw in package rbw
+ Command rc in package rc
+ Command ci in package rcs
+ Command rem in package remind
+ Command icp in package renameutils
+ Command rig in package rig
+ Command rip in package rip2
+ Command rg in package ripgrep
+ Command rga in package ripgrep-all
+ Command rnr in package rnr                             Command rpm in package rpm
+ Command rq in package rq
+ Command erb in package ruby
+ Command ri in package ruby-ri                          Command sv in package runit                            Command net in package samba
+ Command scc in package scc
+ Command sd in package sd
+ Command srm in package secure-delete
+ Command sed in package sed                             Command shc in package shc                             Command ag in package silversearcher-ag                Command sl in package sl
+ Command fls in package sleuthkit
+ Command gst in package smalltalk
+ Command rec in package sox
+ Command st in package st from the x11-repo repository
+ Command svn in package subversion
+ Command sun in package sun
+ Command sr in package surfraw
+ Command tar in package tar
+ Command tsp in package task-spooler
+ Command tcc in package tcc
+ Command nns in package tcllib
+ Command tdl in package tdl
+ Command tea in package tea
+ Command tsh in package teleport-tsh
+ Command am in package termux-am
+ Command cmd in package termux-tools
+ Command ebb in package texlive-bin
+ Command tig in package tig                             Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command tor in package tor
+ Command trz in package trzsz-go
+ Command tsu in package tsu
+ Command tut in package tut
+ Command tjs in package txikijs
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command upx in package upx
+ Command cal in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command viu in package viu
+ Command vlc in package vlc
+ Command vlc in package vlc-qt from the x11-repo repository
+ Command vtm in package vtm
+ Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command wiz in package wiz
+ Command wol in package wol
+ Command wrk in package wrk
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh
+ Command xml in package xmlstarlet
+ Command X in package xorg-server from the x11-repo repository
+ Command twm in package xorg-twm from the x11-repo repository
+ Command xev in package xorg-xev from the x11-repo repository
+ Command xxd in package xxd
+ Command xz in package xz-utils
+ Command yad in package yad from the x11-repo repository
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zip in package zip
+ Command zk in package zk                               Command znc in package znc
+ Command zsh in package zsh
+~/downloads $ 11. AI Models                            No command 11. found, did you mean:
+ Command e16 in package e16 from the x11-repo repository
+~/downloads $ 12. Settings
+No command 12. found, did you mean:
+ Command a2x in package asciidoc
+ Command r2 in package radare2
+ Command x2x in package x2x from the x11-repo repository
+~/downloads $ 13. Admin Dashboard                      No command 13. found, did you mean:
+ Command i3 in package i3 from the x11-repo repository
+ Command h3 in package libuber-h3
+ Command w3m in package w3m
+ Command z3 in package z3
+~/downloads $
+~/downloads $ Mobile और Desktop Responsive बनाइए।
+No command Mobile found, did you mean:
+ Command file in package file
+ Command guile in package guile
+ Command iodine in package iodine from the root-repo repository
+ Command refile in package mailutils
+ Command noise in package mesa-demos from the x11-repo repository
+ Command combine in package moreutils
+ Command refile in package nmh
+ Command double in package plotutils from the x11-repo repository
+ Command toilet in package toilet
+ Command ionice in package util-linux
+ Command vile in package vile
+ Command xbill in package xbill from the x11-repo repository
+ Command zoxide in package zoxide
+~/downloads $
+~/downloads $ 13. SECURITY                             No command 13. found, did you mean:
+ Command i3 in package i3 from the x11-repo repository
+ Command h3 in package libuber-h3
+ Command w3m in package w3m
+ Command z3 in package z3
+~/downloads $                                          ~/downloads $ - API Keys Backend में रखें।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - OAuth 2.0।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client                      Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Encrypted Social Tokens।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client                      Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Secure Login।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client                      Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Rate Limiting।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client                      Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Input Validation।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client                      Command X in package xorg-server from the x11-repo repository
+~/downloads $ - CORS Configuration।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client                      Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Permission Management।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository                                                ~/downloads $ - Secure File Upload।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - User Data Protection।
+No command - found, did you mean:                       Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $
+~/downloads $ 14. FREE API INTEGRATION                 No command 14. found, did you mean:
+ Command c44 in package djvulibre
+ Command m4 in package m4
+~/downloads $
+~/downloads $ सबसे पहले उपलब्ध Free API और Open-source AI Models जोड़ें।
+सबसे: command not found
+~/downloads $                                          ~/downloads $ हर API के लिए:
+हर: command not found
+~/downloads $
+~/downloads $ - Official Provider।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton                           Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - API Endpoint।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton                           Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Authentication।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Required API Key।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Free Usage Limits।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Integration Code।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $ - Testing Code।
+No command - found, did you mean:
+ Command [ in package coreutils
+ Command k in package kona
+ Command o in package orbiton
+ Command q in package q-dns-client
+ Command X in package xorg-server from the x11-repo repository
+~/downloads $
+~/downloads $ किसी Paid API को मेरी अनुमति के बिना इस्तेमाल न करें। Free Quota समाप्त होने पर स्पष्ट सूचना दें।
+किसी: command not found
+~/downloads $
+~/downloads $ 15. FINAL DEVELOPMENT
+No command 15. found, did you mean:
+ Command 7zz in package 7zip
+ Command ack in package ack-grep
+ Command acr in package acr
+ Command age in package age
+ Command agg in package agg
+ Command aha in package aha
+ Command adb in package android-tools
+ Command ant in package ant
+ Command ab in package apache2
+ Command apt in package apt
+ Command arj in package arj
+ Command ark in package ark from the x11-repo repository
+ Command a2x in package asciidoc
+ Command asy in package asymptote
+ Command at in package at                               Command als in package atool
+ Command aws in package awscli
+ Command bat in package bat                             Command bc in package bc
+ Command bsh in package beanshell
+ Command bed in package bed
+ Command as in package binutils
+ Command bk in package bk
+ Command atc in package bsd-games
+ Command buf in package buf
+ Command ash in package busybox
+ Command bvi in package bvi
+ Command cfm in package cfm                             Command cjs in package cjs from the x11-repo repository
+ Command c++ in package clang
+ Command ccr in package codecrypt
+ Command cbc in package coinor-cbc
+ Command clp in package coinor-clp
+ Command ctr in package containerd from the root-repo repository
+ Command [ in package coreutils
+ Command ocs in package cscope
+ Command lp in package cups
+ Command cvs in package cvs
+ Command d8 in package d8
+ Command dar in package dar
+ Command sh in package dash
+ Command dlv in package delve
+ Command dia in package dia from the x11-repo repository
+ Command cmp in package diffutils
+ Command bzz in package djvulibre
+ Command dig in package dnsutils
+ Command scp in package dropbear
+ Command dtc in package dtc
+ Command dte in package dte
+ Command dua in package dua
+ Command duc in package duc
+ Command duf in package duf                             Command duk in package duktape
+ Command dwm in package dwm from the x11-repo repository
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ecj in package ecj
+ Command ecl in package ecl                             Command ed in package ed
+ Command eja in package eja
+ Command ef in package electric-fence
+ Command iex in package elixir
+ Command eog in package eog from the x11-repo repository
+ Command eom in package eom from the x11-repo repository
+ Command erl in package erlang
+ Command et in package et
+ Command tsh in package etsh
+ Command eww in package eww from the x11-repo repository
+ Command eza in package eza
+ Command fcp in package fcp
+ Command fd in package fd                               Command fdm in package fdm
+ Command feh in package feh from the x11-repo repository
+ Command fff in package fff
+ Command fio in package fio from the root-repo repository
+ Command bbc in package flang
+ Command fm in package fm                               Command fx in package fx
+ Command fzf in package fzf
+ Command fzy in package fzy
+ Command gac in package gap
+ Command dl in package gatling
+ Command awk in package gawk
+ Command gbt in package gbt
+ Command gdb in package gdb                             Command gdu in package gdu
+ Command era in package geth-utils
+ Command gh in package gh
+ Command ghc in package ghc
+ Command gs in package ghostscript
+ Command git in package git
+ Command ein in package gitoxide
+ Command gio in package glib
+ Command gn in package gn
+ Command gpg in package gnupg                           Command go in package golang
+ Command tsc in package gotify
+ Command gm in package graphicsmagick
+ Command dot in package graphviz
+ Command eqn in package groff
+ Command gsf in package gsf-tools
+ Command gum in package gum
+ Command gw in package gw from the x11-repo repository
+ Command ghb in package handbrake from the x11-repo repository
+ Command hx in package helix
+ Command hcd in package hfsutils                        Command hh in package hstr
+ Command hub in package hub
+ Command hut in package hut
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command iat in package iat
+ Command ftp in package inetutils
+ Command ip in package iproute2
+ Command na6 in package ipv6toolkit                     Command vvp in package iverilog
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command joe in package joe
+ Command jq in package jq
+ Command jql in package jql
+ Command joe in package jupp
+ Command jwm in package jwm from the x11-repo repository                                                       Command k9s in package k9s
+ Command kak in package kakoune
+ Command kew in package kew
+ Command kig in package kig from the x11-repo repository
+ Command k in package kona
+ Command ksu in package krb5
+ Command dub in package ldc
+ Command ldd in package ldd
+ Command lf in package lf
+ Command lha in package lhasa                           Command pl in package libgnustep-base
+ Command h5cc in package libhdf5
+ Command dwp in package libllvm
+ Command psl in package libpsl
+ Command h3 in package libuber-h3
+ Command cvt in package libxcvt from the x11-repo repository
+ Command lit in package lit
+ Command ld in package lld
+ Command ar in package llvm                             Command not in package llvm-tools
+ Command lnd in package lnd
+ Command ksh in package loksh
+ Command lr in package lr
+ Command lrb in package lrzsz
+ Command lsd in package lsd
+ Command lua in package lua51
+ Command lua in package lua52                           Command lua in package lua53
+ Command lua in package lua54
+ Command lua in package lua55
+ Command lux in package lux
+ Command lx in package lux-cli
+ Command lvm in package lvm2 from the root-repo repository
+ Command lyx in package lyx from the x11-repo repository
+ Command lz4 in package lz4
+ Command m4 in package m4
+ Command ali in package mailutils
+ Command man in package mandoc
+ Command mvn in package maven
+ Command mc in package mc
+ Command mdp in package mdp
+ Command mdb in package mercury
+ Command ray in package mesa-demos from the x11-repo repository
+ Command mg in package mg
+ Command mlr in package miller
+ Command al in package mono
+ Command mop in package mop
+ Command pee in package moreutils
+ Command mpc in package mpc
+ Command mpd in package mpd
+ Command mpv in package mpv
+ Command mpv in package mpv-x from the x11-repo repository
+ Command lz in package mtools
+ Command mtr in package mtr from the root-repo repository
+ Command mu in package mu
+ Command mr in package myrepos
+ Command psc in package n-t-roff-sc
+ Command tic in package ncurses-utils
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command arp in package net-tools
+ Command nc in package netcat-openbsd
+ Command nim in package nim
+ Command nc in package nmap
+ Command ali in package nmh
+ Command nnn in package nnn
+ Command nms in package no-more-secrets
+ Command npm in package npm
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command oma in package oma
+ Command iv in package openimageio from the x11-repo repository
+ Command jar in package openjdk-21
+ Command jar in package openjdk-25
+ Command scp in package openssh
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command sem in package parallel
+ Command gp in package pari
+ Command fpp in package pathpicker
+ Command pb in package pb                               Command pet in package pet
+ Command php in package php
+ Command pil in package picolisp                        Command ode in package plotutils from the x11-repo repository
+ Command ps in package procps
+ Command cct in package proj
+ Command pd in package proot-distro
+ Command pup in package pup
+ Command pv in package pv
+ Command pip in package python-pip
+ Command q in package q-dns-client
+ Command moc in package qt5-qtbase from the x11-repo repository
+ Command qml in package qt5-qtdeclarative from the x11-repo repository
+ Command qev in package qt5-qttools from the x11-repo repository
+ Command qjs in package quickjs-ng
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rbw in package rbw
+ Command rc in package rc
+ Command ci in package rcs
+ Command rem in package remind
+ Command icp in package renameutils
+ Command rig in package rig
+ Command rip in package rip2
+ Command rg in package ripgrep
+ Command rga in package ripgrep-all
+ Command rnr in package rnr
+ Command rpm in package rpm
+ Command rq in package rq
+ Command erb in package ruby
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command net in package samba
+ Command scc in package scc
+ Command sd in package sd                               Command srm in package secure-delete
+ Command sed in package sed
+ Command shc in package shc
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command fls in package sleuthkit
+ Command gst in package smalltalk                       Command rec in package sox
+ Command st in package st from the x11-repo repository
+ Command svn in package subversion
+ Command sun in package sun
+ Command sr in package surfraw
+ Command tar in package tar
+ Command tsp in package task-spooler
+ Command tcc in package tcc
+ Command nns in package tcllib
+ Command tdl in package tdl
+ Command tea in package tea
+ Command tsh in package teleport-tsh
+ Command am in package termux-am
+ Command cmd in package termux-tools
+ Command ebb in package texlive-bin
+ Command tig in package tig                             Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command tor in package tor
+ Command trz in package trzsz-go
+ Command tsu in package tsu
+ Command tut in package tut
+ Command tjs in package txikijs
+ Command ty in package ty                               Command ug in package ugrep
+ Command up in package up
+ Command upx in package upx
+ Command cal in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command viu in package viu
+ Command vlc in package vlc
+ Command vlc in package vlc-qt from the x11-repo repository
+ Command vtm in package vtm
+ Command w3m in package w3m
+ Command wg in package wireguard-tools                  Command wiz in package wiz
+ Command wol in package wol
+ Command wrk in package wrk
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh
+ Command xml in package xmlstarlet
+ Command X in package xorg-server from the x11-repo repository                                                 Command twm in package xorg-twm from the x11-repo repository
+ Command xev in package xorg-xev from the x11-repo repository
+ Command xxd in package xxd
+ Command xz in package xz-utils
+ Command yad in package yad from the x11-repo repository                                                       Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zip in package zip
+ Command zk in package zk
+ Command znc in package znc
+ Command zsh in package zsh
+~/downloads $
+~/downloads $ मुझे एक ही पूरा Project दीजिए जिसमें शामिल हों:मुझे: command not found
+~/downloads $
+~/downloads $ 1. Complete Frontend Source Code।
+No command 1. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils                         Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript                      Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository  Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3                       Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg                               Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim            Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils                        Command nu in package nushell                          Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 2. Complete Backend Source Code।
+No command 2. found, did you mean:
+ Command ab in package apache2
+ Command a2x in package asciidoc
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups                             Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx                               Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn                               Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools                           Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd                   Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro                     Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep                          Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw                          Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep                            Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli                   Command vi in package vis
+ Command wg in package wireguard-tools
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils                         Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 3. All AI API Integration।
+No command 3. found, did you mean:
+ Command ab in package apache2
+ Command at in package at                               Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8                               Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx                               Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository  Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq                               Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv                               Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository                                                    Command vt in package virustotal-cli
+ Command vi in package vis
+ Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq                               Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 4. Social Media API Integration।
+No command 4. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command c44 in package djvulibre
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn                               Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr                             Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg                               Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd                   Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton                           Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository                                                 Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd                               Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer                       Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim                              Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3                               Command zk in package zk
+~/downloads $ 5. Database और Schema।
+No command 5. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk                               Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed                               Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript                      Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz                               Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base                  Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu                               Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell                          Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari                             Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2                          Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag                Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw                          Command pt in package tcllib                           Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 6. API Router।
+No command 6. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base                  Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm                             Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu                               Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep                          Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl                               Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv                               Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 7. Server Configuration।
+No command 7. found, did you mean:                      Command 7z in package p7zip
+~/downloads $ 8. .env.example।
+No command 8. found, did you mean:
+ Command ab in package apache2
+ Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk                               Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups
+ Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed                               Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm
+ Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript                      Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz
+ Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz                               Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2                         Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command jq in package jq
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3                       Command ld in package lld
+ Command ar in package llvm
+ Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg                               Command al in package mono
+ Command ts in package moreutils
+ Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim            Command nc in package netcat-openbsd
+ Command nc in package nmap
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton                           Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client                      Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2                          Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag                Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim                              Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository                                                 Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 9. API Documentation।
+No command 9. found, did you mean:
+ Command ab in package apache2                          Command at in package at
+ Command bc in package bc
+ Command as in package binutils
+ Command bk in package bk
+ Command nc in package busybox
+ Command cc in package clang
+ Command [ in package coreutils
+ Command lp in package cups                             Command d8 in package d8
+ Command sh in package dash
+ Command dx in package dx
+ Command ed in package ed
+ Command ef in package electric-fence
+ Command et in package et
+ Command fd in package fd
+ Command fm in package fm                               Command fx in package fx
+ Command dl in package gatling
+ Command gh in package gh
+ Command gs in package ghostscript
+ Command gn in package gn
+ Command go in package golang
+ Command gm in package graphicsmagick
+ Command gc in package graphviz                         Command gw in package gw from the x11-repo repository
+ Command hx in package helix
+ Command hh in package hstr
+ Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command ip in package iproute2
+ Command iw in package iw from the root-repo repository
+ Command jo in package jo                               Command jq in package jq
+ Command k9s in package k9s
+ Command k in package kona
+ Command lf in package lf
+ Command pl in package libgnustep-base
+ Command h3 in package libuber-h3
+ Command ld in package lld
+ Command ar in package llvm                             Command lr in package lr
+ Command lx in package lux-cli
+ Command m4 in package m4
+ Command mc in package mc
+ Command ml in package mercury
+ Command mg in package mg
+ Command al in package mono
+ Command ts in package moreutils                        Command lz in package mtools
+ Command mu in package mu
+ Command mr in package myrepos
+ Command sc in package n-t-roff-sc
+ Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command nc in package netcat-openbsd
+ Command nc in package nmap                             Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository                                                   Command ol in package ol
+ Command iv in package openimageio from the x11-repo repository
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command gp in package pari
+ Command pb in package pb
+ Command ps in package procps
+ Command pd in package proot-distro
+ Command pv in package pv
+ Command q in package q-dns-client
+ Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rc in package rc
+ Command ci in package rcs
+ Command rg in package ripgrep
+ Command rq in package rq
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command sd in package sd
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command st in package st from the x11-repo repository
+ Command sr in package surfraw
+ Command pt in package tcllib
+ Command am in package termux-am
+ Command df in package termux-tools
+ Command ht in package texlive-bin
+ Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command ty in package ty
+ Command ug in package ugrep
+ Command up in package up
+ Command ul in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command wg in package wireguard-tools
+ Command xh in package xh
+ Command X in package xorg-server from the x11-repo repository
+ Command xz in package xz-utils
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zk in package zk
+~/downloads $ 10. Installation Instructions।
+No command 10. found, did you mean:
+ Command 2048 in package 2048-c
+ Command 7zz in package 7zip
+ Command ack in package ack-grep
+ Command acr in package acr
+ Command age in package age
+ Command agg in package agg
+ Command aha in package aha
+ Command adb in package android-tools
+ Command ant in package ant
+ Command ab in package apache2
+ Command apt in package apt                             Command arj in package arj
+ Command ark in package ark from the x11-repo repository                                                       Command a2x in package asciidoc
+ Command asy in package asymptote
+ Command at in package at
+ Command als in package atool
+ Command aws in package awscli
+ Command bat in package bat
+ Command bc in package bc
+ Command bsh in package beanshell
+ Command bed in package bed
+ Command as in package binutils                         Command bk in package bk
+ Command atc in package bsd-games
+ Command buf in package buf
+ Command ash in package busybox
+ Command bvi in package bvi
+ Command cfm in package cfm
+ Command cjs in package cjs from the x11-repo repository
+ Command c++ in package clang
+ Command ccr in package codecrypt
+ Command cbc in package coinor-cbc
+ Command clp in package coinor-clp
+ Command ctr in package containerd from the root-repo repository
+ Command [ in package coreutils
+ Command ocs in package cscope
+ Command lp in package cups
+ Command cvs in package cvs
+ Command d8 in package d8
+ Command dar in package dar
+ Command sh in package dash
+ Command dlv in package delve
+ Command dia in package dia from the x11-repo repository
+ Command cmp in package diffutils
+ Command bzz in package djvulibre
+ Command dig in package dnsutils                        Command scp in package dropbear
+ Command dtc in package dtc
+ Command dte in package dte
+ Command dua in package dua
+ Command duc in package duc
+ Command duf in package duf                             Command duk in package duktape
+ Command dwm in package dwm from the x11-repo repository
+ Command dx in package dx
+ Command e16 in package e16 from the x11-repo repository
+ Command ecj in package ecj
+ Command ecl in package ecl
+ Command ed in package ed
+ Command eja in package eja
+ Command ef in package electric-fence
+ Command iex in package elixir
+ Command eog in package eog from the x11-repo repository
+ Command eom in package eom from the x11-repo repository
+ Command erl in package erlang
+ Command et in package et
+ Command tsh in package etsh
+ Command eww in package eww from the x11-repo repository
+ Command eza in package eza                             Command fcp in package fcp
+ Command fd in package fd
+ Command fdm in package fdm                             Command feh in package feh from the x11-repo repository
+ Command fff in package fff
+ Command fio in package fio from the root-repo repository
+ Command bbc in package flang
+ Command fm in package fm
+ Command fx in package fx
+ Command fzf in package fzf
+ Command fzy in package fzy
+ Command gac in package gap                             Command dl in package gatling
+ Command awk in package gawk
+ Command gbt in package gbt
+ Command gdb in package gdb
+ Command gdu in package gdu
+ Command era in package geth-utils
+ Command gh in package gh                               Command ghc in package ghc
+ Command gs in package ghostscript
+ Command git in package git
+ Command ein in package gitoxide
+ Command gio in package glib
+ Command gn in package gn
+ Command gpg in package gnupg                           Command go in package golang
+ Command tsc in package gotify
+ Command gm in package graphicsmagick                   Command dot in package graphviz
+ Command eqn in package groff
+ Command gsf in package gsf-tools                       Command gum in package gum
+ Command gw in package gw from the x11-repo repository
+ Command ghb in package handbrake from the x11-repo repository
+ Command hx in package helix
+ Command hcd in package hfsutils                        Command hh in package hstr
+ Command hub in package hub
+ Command hut in package hut                             Command hz in package hz
+ Command i3 in package i3 from the x11-repo repository
+ Command iat in package iat
+ Command ftp in package inetutils
+ Command ip in package iproute2
+ Command na6 in package ipv6toolkit
+ Command vvp in package iverilog                        Command iw in package iw from the root-repo repository
+ Command jo in package jo
+ Command joe in package joe
+ Command jq in package jq
+ Command jql in package jql
+ Command joe in package jupp
+ Command jwm in package jwm from the x11-repo repository
+ Command k9s in package k9s
+ Command kak in package kakoune
+ Command kew in package kew
+ Command kig in package kig from the x11-repo repository
+ Command k in package kona
+ Command ksu in package krb5
+ Command dub in package ldc
+ Command ldd in package ldd
+ Command lf in package lf
+ Command lha in package lhasa
+ Command pl in package libgnustep-base
+ Command dwp in package libllvm
+ Command psl in package libpsl
+ Command h3 in package libuber-h3
+ Command cvt in package libxcvt from the x11-repo repository
+ Command lit in package lit
+ Command ld in package lld
+ Command ar in package llvm
+ Command not in package llvm-tools
+ Command lnd in package lnd
+ Command ksh in package loksh
+ Command lr in package lr
+ Command lrb in package lrzsz
+ Command lsd in package lsd
+ Command lua in package lua51
+ Command lua in package lua52
+ Command lua in package lua53
+ Command lua in package lua54
+ Command lua in package lua55
+ Command lux in package lux
+ Command lx in package lux-cli
+ Command lvm in package lvm2 from the root-repo repository
+ Command lyx in package lyx from the x11-repo repository
+ Command lz4 in package lz4
+ Command m4 in package m4
+ Command ali in package mailutils
+ Command man in package mandoc
+ Command mvn in package maven
+ Command mc in package mc
+ Command mdp in package mdp
+ Command mdb in package mercury
+ Command ray in package mesa-demos from the x11-repo repository
+ Command mg in package mg
+ Command mlr in package miller
+ Command al in package mono
+ Command mop in package mop
+ Command pee in package moreutils
+ Command mpc in package mpc
+ Command mpd in package mpd
+ Command mpv in package mpv
+ Command mpv in package mpv-x from the x11-repo repository
+ Command lz in package mtools
+ Command mtr in package mtr from the root-repo repository
+ Command mu in package mu
+ Command mr in package myrepos
+ Command psc in package n-t-roff-sc
+ Command tic in package ncurses-utils                   Command ne in package ne
+ Command ex in package neovim-nightly,neovim
+ Command arp in package net-tools                       Command nc in package netcat-openbsd
+ Command nim in package nim
+ Command nc in package nmap
+ Command ali in package nmh
+ Command nnn in package nnn
+ Command nms in package no-more-secrets
+ Command npm in package npm
+ Command pp in package nss-utils
+ Command nu in package nushell
+ Command nx in package nxengine from the x11-repo repository
+ Command ol in package ol
+ Command oma in package oma
+ Command iv in package openimageio from the x11-repo repository
+ Command jar in package openjdk-21
+ Command jar in package openjdk-25
+ Command scp in package openssh
+ Command o in package orbiton
+ Command 7z in package p7zip
+ Command sem in package parallel
+ Command gp in package pari
+ Command fpp in package pathpicker
+ Command pb in package pb
+ Command pet in package pet
+ Command php in package php
+ Command pil in package picolisp
+ Command ode in package plotutils from the x11-repo repository
+ Command ps in package procps
+ Command cct in package proj
+ Command pd in package proot-distro
+ Command pup in package pup
+ Command pv in package pv
+ Command pip in package python-pip
+ Command q in package q-dns-client
+ Command moc in package qt5-qtbase from the x11-repo repository
+ Command qml in package qt5-qtdeclarative from the x11-repo repository
+ Command qev in package qt5-qttools from the x11-repo repository
+ Command qjs in package quickjs-ng                      Command qs in package quickshell from the x11-repo repository
+ Command r2 in package radare2
+ Command rbw in package rbw
+ Command rc in package rc
+ Command ci in package rcs
+ Command rem in package remind
+ Command icp in package renameutils
+ Command rig in package rig
+ Command rip in package rip2
+ Command rg in package ripgrep
+ Command rga in package ripgrep-all
+ Command rnr in package rnr
+ Command rpm in package rpm
+ Command rq in package rq
+ Command erb in package ruby
+ Command ri in package ruby-ri
+ Command sv in package runit
+ Command net in package samba
+ Command scc in package scc                             Command sd in package sd
+ Command srm in package secure-delete
+ Command sed in package sed
+ Command shc in package shc
+ Command ag in package silversearcher-ag
+ Command sl in package sl
+ Command fls in package sleuthkit
+ Command gst in package smalltalk                       Command rec in package sox
+ Command st in package st from the x11-repo repository
+ Command svn in package subversion
+ Command sun in package sun
+ Command sr in package surfraw
+ Command tar in package tar
+ Command tsp in package task-spooler
+ Command tcc in package tcc                             Command nns in package tcllib
+ Command tdl in package tdl
+ Command tea in package tea
+ Command tsh in package teleport-tsh
+ Command am in package termux-am
+ Command cmd in package termux-tools
+ Command ebb in package texlive-bin
+ Command tig in package tig                             Command sn in package tin-summer
+ Command tf in package tinyfugue
+ Command tor in package tor
+ Command trz in package trzsz-go
+ Command tsu in package tsu
+ Command tut in package tut
+ Command tjs in package txikijs
+ Command ty in package ty                               Command ug in package ugrep
+ Command up in package up
+ Command upx in package upx
+ Command cal in package util-linux
+ Command cu in package uucp
+ Command uv in package uv
+ Command ex in package vim
+ Command ex in package vim-gtk from the x11-repo repository
+ Command vt in package virustotal-cli
+ Command vi in package vis
+ Command viu in package viu
+ Command vlc in package vlc
+ Command vlc in package vlc-qt from the x11-repo repository
+ Command vtm in package vtm                             Command w3m in package w3m
+ Command wg in package wireguard-tools
+ Command wiz in package wiz
+ Command wol in package wol
+ Command wrk in package wrk
+ Command x2x in package x2x from the x11-repo repository
+ Command xh in package xh                               Command xml in package xmlstarlet
+ Command X in package xorg-server from the x11-repo repository
+ Command twm in package xorg-twm from the x11-repo repository
+ Command xev in package xorg-xev from the x11-repo repository
+ Command xxd in package xxd                             Command xz in package xz-utils
+ Command yad in package yad from the x11-repo repository
+ Command ya in package yazi
+ Command yq in package yq
+ Command z3 in package z3
+ Command zip in package zip
+ Command zk in package zk                               Command znc in package znc
+ Command zsh in package zsh
+~/downloads $ 11. Deployment Instructions।
+No command 11. found, did you mean:
+ Command e16 in package e16 from the x11-repo repository
+~/downloads $ 12. Testing और Error Reports।
+No command 12. found, did you mean:                     Command a2x in package asciidoc
+ Command r2 in package radare2
+ Command x2x in package x2x from the x11-repo repository
+~/downloads $
+~/downloads $ सभी सुविधाओं को वास्तव में उपलब्ध APIs से जोड़ें। नकली API Responses या Fake Success Messages नहीं होने चाहिए।                                                     सभी: command not found
+~/downloads $
+~/downloads $ यदि किसी Provider की API Key उपलब्ध नहीं है तो उस Provider को Not Connected दिखाएँ और API Key जोड़ने का विकल्प दें।
+यदि: command not found
+~/downloads $
+~/downloads $ पहले पूरे प्रोजेक्ट का निर्माण करें। उसके बाद प्रत्येक API का Connection Test करें। अंत में बताएं कि कौन-सी API सफलतापूर्वक Connected है और कौन-सी अभी Configuration की प्रतीकषा कर रही है।
+पहले: command not found
+~/downloads $
+~/downloads $ मेरी अंतिम जरूरत: BBG AI एक ही वेबसाइट पर AI Chat, AI Image, AI Video, AI Website Builder, AI Voice, AI Coding, Translation और Automatic Social Media Publishing वाला वास्तविक All-in-One AI Platform बने।
